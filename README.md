@@ -23,8 +23,8 @@ Small things you can play with. They open in the browser, with nothing to instal
 <tr>
 <td width="50%" valign="top">
 <a href="https://ucagriyildirim.github.io/out-of-order/"><img src="img/out-of-order.webp" alt="Out of Order" width="100%"></a>
-<br><b>Out of Order</b><br>A card payment you can break, one part at a time.<br>
-<a href="https://ucagriyildirim.github.io/out-of-order/">Try it</a> or <a href="https://github.com/ucagriyildirim/out-of-order">see the code</a>
+<br><b>Out of Order</b><br>A card payment and a text message you can break, one part at a time.<br>
+Try <a href="https://ucagriyildirim.github.io/out-of-order/">the payment</a> or <a href="https://ucagriyildirim.github.io/out-of-order/message.html">the message</a>, or <a href="https://github.com/ucagriyildirim/out-of-order">see the code</a>
 </td>
 <td width="50%" valign="top">
 <a href="https://ucagriyildirim.github.io/sew-what/"><img src="img/sew-what.webp" alt="Sew What" width="100%"></a>
