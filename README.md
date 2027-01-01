@@ -1,4 +1,4 @@
-Small things for the web that you can play with. They open in the browser, with nothing to install.
+Small things you can play with. They open in the browser, with nothing to install. The last one is for your Mac.
 
 <table>
 <tr>
@@ -54,6 +54,13 @@ Small things for the web that you can play with. They open in the browser, with 
 <a href="https://ucagriyildirim.github.io/page-golf/"><img src="img/page-golf.webp" alt="Page Golf" width="100%"></a>
 <br><b>Page Golf</b><br>Turns any web page into a mini golf course.<br>
 <a href="https://ucagriyildirim.github.io/page-golf/">Try it</a> or <a href="https://github.com/ucagriyildirim/page-golf">see the code</a>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/ucagriyildirim/dust-sheet"><img src="img/dust-sheet.webp" alt="Dust Sheet" width="100%"></a>
+<br><b>Dust Sheet</b><br>A Mac app that throws a cloth over the apps that distract you.<br>
+<a href="https://github.com/ucagriyildirim/dust-sheet">Get it and see the code</a>
 </td>
 </tr>
 </table>
