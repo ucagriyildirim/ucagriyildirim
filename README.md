@@ -57,7 +57,12 @@ Try <a href="https://ucagriyildirim.github.io/out-of-order/">the payment</a> or 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+<a href="https://ucagriyildirim.github.io/comes-with/"><img src="img/comes-with.webp" alt="Comes With" width="100%"></a>
+<br><b>Comes With</b><br>Take one file from a GitHub project, with everything it needs.<br>
+<a href="https://ucagriyildirim.github.io/comes-with/">Try it</a> or <a href="https://github.com/ucagriyildirim/comes-with">see the code</a>
+</td>
+<td width="50%" valign="top">
 <a href="https://github.com/ucagriyildirim/dust-sheet"><img src="img/dust-sheet.webp" alt="Dust Sheet" width="100%"></a>
 <br><b>Dust Sheet</b><br>A Mac app that throws a cloth over the apps that distract you.<br>
 <a href="https://github.com/ucagriyildirim/dust-sheet">Get it and see the code</a>
