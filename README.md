@@ -2,6 +2,13 @@ Small things for the web that you can play with. They open in the browser, with 
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+<a href="https://ucagriyildirim.github.io/sheet-dreams/"><img src="img/sheet-dreams.webp" alt="Sheet Dreams" width="100%"></a>
+<br><b>Sheet Dreams</b><br>Write down a dream and it turns into a lit box of cut paper.<br>
+<a href="https://ucagriyildirim.github.io/sheet-dreams/">Try it</a> or <a href="https://github.com/ucagriyildirim/sheet-dreams">see the code</a>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://ucagriyildirim.github.io/series-of-tubes/"><img src="img/series-of-tubes.webp" alt="Series of Tubes" width="100%"></a>
 <br><b>Series of Tubes</b><br>Plays a sequence diagram as mail in pneumatic tubes.<br>
