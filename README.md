@@ -1,62 +1,52 @@
-# Cagri Yildirim
-
-I make small things for the web that you can play with. They all open in the browser, with nothing to install. Click a picture to try one.
+Small things for the web that you can play with. They open in the browser, with nothing to install.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/series-of-tubes/"><img src="https://raw.githubusercontent.com/ucagriyildirim/series-of-tubes/main/docs/demo.gif" alt="Series of Tubes demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/series-of-tubes/">Series of Tubes</a></b><br>
-Plays a Mermaid sequence diagram as mail in pneumatic tubes.<br>
-<a href="https://github.com/ucagriyildirim/series-of-tubes">Code</a>
+<a href="https://ucagriyildirim.github.io/series-of-tubes/"><img src="img/series-of-tubes.webp" alt="Series of Tubes" width="100%"></a>
+<br><b>Series of Tubes</b><br>Plays a sequence diagram as mail in pneumatic tubes.<br>
+<a href="https://ucagriyildirim.github.io/series-of-tubes/">Try it</a> or <a href="https://github.com/ucagriyildirim/series-of-tubes">see the code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/best-before/"><img src="https://raw.githubusercontent.com/ucagriyildirim/best-before/main/docs/demo.gif" alt="Best Before demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/best-before/">Best Before</a></b><br>
-See which packages in a JavaScript project have gone off, as food in a fridge.<br>
-<a href="https://github.com/ucagriyildirim/best-before">Code</a>
+<a href="https://ucagriyildirim.github.io/best-before/"><img src="img/best-before.webp" alt="Best Before" width="100%"></a>
+<br><b>Best Before</b><br>Shows which packages in a JavaScript project have gone off.<br>
+<a href="https://ucagriyildirim.github.io/best-before/">Try it</a> or <a href="https://github.com/ucagriyildirim/best-before">see the code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/out-of-order/"><img src="https://raw.githubusercontent.com/ucagriyildirim/out-of-order/main/docs/demo.gif" alt="Out of Order demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/out-of-order/">Out of Order</a></b><br>
-A card payment as a little machine. Break a part and see what the customer sees.<br>
-<a href="https://github.com/ucagriyildirim/out-of-order">Code</a>
+<a href="https://ucagriyildirim.github.io/out-of-order/"><img src="img/out-of-order.webp" alt="Out of Order" width="100%"></a>
+<br><b>Out of Order</b><br>A card payment you can break, one part at a time.<br>
+<a href="https://ucagriyildirim.github.io/out-of-order/">Try it</a> or <a href="https://github.com/ucagriyildirim/out-of-order">see the code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/sew-what/"><img src="https://raw.githubusercontent.com/ucagriyildirim/sew-what/main/docs/demo.gif" alt="Sew What demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/sew-what/">Sew What</a></b><br>
-The notes your AI keeps about you, as buttons on felt. Find the loose threads.<br>
-<a href="https://github.com/ucagriyildirim/sew-what">Code</a>
+<a href="https://ucagriyildirim.github.io/sew-what/"><img src="img/sew-what.webp" alt="Sew What" width="100%"></a>
+<br><b>Sew What</b><br>The notes your AI keeps about you, sewn together.<br>
+<a href="https://ucagriyildirim.github.io/sew-what/">Try it</a> or <a href="https://github.com/ucagriyildirim/sew-what">see the code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/tear-off/"><img src="https://raw.githubusercontent.com/ucagriyildirim/tear-off/main/docs/demo.gif" alt="Tear-off demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/tear-off/">Tear-off</a></b><br>
-Lamppost flyers for web pages, with strips people can pull off.<br>
-<a href="https://github.com/ucagriyildirim/tear-off">Code</a>
+<a href="https://ucagriyildirim.github.io/tear-off/"><img src="img/tear-off.webp" alt="Tear-off" width="100%"></a>
+<br><b>Tear-off</b><br>Lamppost flyers for web pages, with strips to pull off.<br>
+<a href="https://ucagriyildirim.github.io/tear-off/">Try it</a> or <a href="https://github.com/ucagriyildirim/tear-off">see the code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/winky/"><img src="https://raw.githubusercontent.com/ucagriyildirim/winky/main/docs/demo.gif" alt="Winky demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/winky/">Winky</a></b><br>
-Cards that change their picture when you tilt them.<br>
-<a href="https://github.com/ucagriyildirim/winky">Code</a>
+<a href="https://ucagriyildirim.github.io/winky/"><img src="img/winky.webp" alt="Winky" width="100%"></a>
+<br><b>Winky</b><br>Cards that change their picture when you tilt them.<br>
+<a href="https://ucagriyildirim.github.io/winky/">Try it</a> or <a href="https://github.com/ucagriyildirim/winky">see the code</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/change-of-clothes/"><img src="https://raw.githubusercontent.com/ucagriyildirim/change-of-clothes/main/docs/demo.gif" alt="Change of Clothes demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/change-of-clothes/">Change of Clothes</a></b><br>
-One page in four styles. Copy the one you like and give it to your AI.<br>
-<a href="https://github.com/ucagriyildirim/change-of-clothes">Code</a>
+<a href="https://ucagriyildirim.github.io/change-of-clothes/"><img src="img/change-of-clothes.webp" alt="Change of Clothes" width="100%"></a>
+<br><b>Change of Clothes</b><br>One page in four styles that you can copy for your AI.<br>
+<a href="https://ucagriyildirim.github.io/change-of-clothes/">Try it</a> or <a href="https://github.com/ucagriyildirim/change-of-clothes">see the code</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://ucagriyildirim.github.io/page-golf/"><img src="https://raw.githubusercontent.com/ucagriyildirim/page-golf/main/docs/demo.gif" alt="Page Golf demo" width="100%"></a>
-<br><b><a href="https://ucagriyildirim.github.io/page-golf/">Page Golf</a></b><br>
-Turns any web page into a mini golf course.<br>
-<a href="https://github.com/ucagriyildirim/page-golf">Code</a>
+<a href="https://ucagriyildirim.github.io/page-golf/"><img src="img/page-golf.webp" alt="Page Golf" width="100%"></a>
+<br><b>Page Golf</b><br>Turns any web page into a mini golf course.<br>
+<a href="https://ucagriyildirim.github.io/page-golf/">Try it</a> or <a href="https://github.com/ucagriyildirim/page-golf">see the code</a>
 </td>
 </tr>
 </table>
